@@ -1,20 +1,19 @@
-# Hi, I'm Doron Fruchter
+## Doron Fruchter
 
-Computer Science student who builds **Android apps** in **Kotlin** and **Jetpack Compose**.
+Computer Science student at Bar-Ilan University (B.Sc., expected 2028).
 
-## Personal Projects
+Before university I served four and a half years in the IDF. For the last two I was an officer in a special forces unit: I commanded a team of fighters and later ran a training team for new recruits.
 
-### [Collapse](https://github.com/DoronFruchter/Collapse)
-A strategy board game where the board falls apart under your feet. Every move destroys the square you left, and you win by trapping the opponent's King so it has nowhere to go.
-- Play a friend on the same device, or play **against an AI**
-- The AI uses **Minimax with alpha-beta pruning** and a custom scoring function for board positions
-- Built with Kotlin, Jetpack Compose and MVVM
+These days I mostly build Android apps in Kotlin. I also play with running AI models locally using Ollama.
 
-### [SiteBlock](https://github.com/DoronFruchter/SiteBlock)
-A digital-wellbeing app that sets **daily time limits** on distracting websites like Instagram, TikTok and Reddit.
-- Detects the site you're on in Chrome with an **Accessibility Service**
-- Shows a **floating countdown** while you browse and blocks the site when your time runs out
-- One 15-minute extension per day, an automatic **midnight reset** (WorkManager), and **PIN-protected** settings
-- Built with Kotlin, Jetpack Compose, DataStore, foreground services and system overlays
+### Projects
 
+**[Collapse](https://github.com/DoronFruchter/Collapse)** - Android board game (Kotlin, Jetpack Compose).
+Two players on a 7x7 board. Every move destroys the square you came from, and you win by trapping the other player's king. There's a computer opponent that uses minimax with alpha-beta pruning.
 
+**[SiteBlock](https://github.com/DoronFruchter/SiteBlock)** - Android app (Kotlin, Jetpack Compose).
+Gives sites like Instagram, TikTok and Reddit a daily time limit in Chrome. It uses an accessibility service to see which site is open, shows a small countdown on screen, and blocks the site when time runs out. Limits reset at midnight.
+
+### Things I work with
+
+Kotlin, Java, Python, C, JavaScript / Node.js, SQL, HTML/CSS, MongoDB, Kubernetes, Android Studio, Git
